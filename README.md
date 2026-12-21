@@ -14,7 +14,7 @@ Sundial turns a tablet on the kitchen bench into "the House". The kids can see w
 
 Sundial is hosted free by GitHub Pages, from the `docs` folder of your `sundial` repository:
 
-**https://YOUR-NAME.github.io/sundial/**
+**https://samhughes05marr.github.io/sundial/**
 
 Only the app's code is public. Your family's information never goes there: it lives only on your devices.
 
